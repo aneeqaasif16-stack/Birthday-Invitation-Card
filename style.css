@@ -1,0 +1,101 @@
+/* Basic Styling */
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ body {
+    font-family: 'poppins',sans-serif;
+    background: #241638;
+    color: #ffffff;
+    overflow: hidden;
+ }
+ 
+ /* Main Invitation Container */
+ .scene {
+    width: 100%;
+    min-height: 100vh;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    gap: 20px;
+ }
+
+ /* First scene */
+ .scene:nth-child(1)  {
+    display: flex;
+    background: linear-gradient(135deg, #241638, #65418a);
+ }
+
+ .scene.scene:nth-child(1) h1 {
+    color: #fff0d5;
+    font-size: 42px
+ }
+
+ /* Second scene */
+ .scene:nth-child(2) {
+    background: linear-gradient(135deg, #f5e8d5, #d9b8e8);
+    color:#452858;
+ }
+    .scene.scene:nth-child(2) h1 {
+        font-size: 40px;
+    }
+
+    /* Third Scene */
+.scene:nth-child(3) {
+    background: linear-gradient(135deg, #56336f, #25153b);
+}
+.scene.scene:nth-child(3) h1 {
+    color: #ffe5b5;
+    font-size: 38px;
+}
+
+/*Forth Scene */
+.scene:nth-child(4) {
+    background: linear-gradient(135deg, #f8e9dc, #d9b8e8);
+    color: #452858;
+}
+.scene:nth-child(4) img {
+    width: 280px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 2);
+}
+.scene.scene:nth-child(4) h2 {
+    font-size: 38px;
+    color: #6b3d88;
+}
+
+/* Fifth Scene */
+.scene:nth-child(5) {
+    background:linear-gradient(135 #241638, #76519a;)
+}
+.scene.scene:nth-child(5) h1 {
+    color: #ffe5b5;
+    font-size: 38px;
+}
+/* Paragraph Styling */
+ .scene p{
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 500px;
+ }
+
+ /* Mobile Response */
+ @media (max-width: 600px)  {
+    .scene h1 {
+        font-size: 30px !important;
+    }
+    .scene p {
+        font-size: 16px;
+    }
+    .scene:nth-child(4) img {
+        width: 230px;
+        height: 270px;
+    }
+ }
